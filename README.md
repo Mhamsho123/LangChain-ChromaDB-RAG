@@ -24,3 +24,4 @@ The illustration below is based on synthetic data generated from the documents i
     ```
 4. **Access the Frontend**
    - Once the application is running, access the frontend interface at http://localhost:8501/.
+# LangChain-ChromaDB-RAG
